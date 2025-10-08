@@ -49,7 +49,7 @@ const PasswordReset = () => {
           </div>
           <button
             type="submit"
-            className="my-2 cursor-pointer w-full bg-blue-900 text-white py-2 text-xl rounded-md"
+            className="my-2 cursor-pointer w-full bg-blue-900 text-white py-2 text-xl rounded-md outline-0"
           >
             Reset Password
           </button>
