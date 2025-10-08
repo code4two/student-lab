@@ -1,8 +1,12 @@
+import SideBar from "../component/SideBar";
+import TopBar from "../component/TopBar";
+
 const MainNavigation = () => {
   return (
-    <div>
-      <h1>MainNavigation Page Rendered Here</h1>
-    </div>
+    <header className="grid grid-cols-12">
+      <SideBar />
+      <TopBar />
+    </header>
   );
 };
 
