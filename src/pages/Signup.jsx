@@ -111,7 +111,7 @@ const Signup = () => {
           </div>
           <button
             type="submit"
-            className="mb-4 cursor-pointer w-full bg-blue-900 text-white py-2 text-xl rounded-md"
+            className="mb-4 cursor-pointer w-full bg-blue-900 text-white py-2 text-xl rounded-md outline-0"
           >
             CREATE ACCOUNT
           </button>
