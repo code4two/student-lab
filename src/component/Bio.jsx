@@ -1,6 +1,6 @@
 const Bio = ({ BioImage, BioTitle, BioDescription }) => {
   return (
-    <section className="flex flex-col justify-center items-center p-3">
+    <section className="flex flex-col justify-center items-center font-bold px-5 mt-6">
       <div className="mb-2">
         <img className="rounded-full h-15 w-15" src={BioImage} alt="BioLogo" />
       </div>
