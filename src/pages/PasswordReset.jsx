@@ -61,7 +61,7 @@ const PasswordReset = () => {
                   className="text-red-600 font-semibold hover:underline"
                   to="/"
                 >
-                  Sign In
+                  Log In
                 </Link>
               </span>
             </p>
