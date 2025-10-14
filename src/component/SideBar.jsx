@@ -25,10 +25,15 @@ const SideBar = () => {
           BioDescription="Buiding solution based scalable projects responsive on all screens"
         />
         <div className="px-2 pt-2">
-          <Navbar title="Dashboard" Icon2={RxDashboard} SideLink="/" />
+          <Navbar title="Dashboard" Icon2={RxDashboard} SideLink="" />
           <Navbar title="Add New Task" Icon2={PiStudentBold} SideLink="" />
           <Navbar title="Pending Tasks" Icon2={IoMdSchool} SideLink="" />
           <Navbar title="Completed Tasks" Icon2={CgProfile} SideLink="" />
+        </div>
+        <div className="px-2 bg-red-400">
+          <div className="flex items-center">
+            <Navbar title="Log out =>" Icon2={CgProfile} SideLink="/" />
+          </div>
         </div>
       </div>
     </section>
