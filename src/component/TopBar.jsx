@@ -4,7 +4,7 @@ import { IoNotifications } from "react-icons/io5";
 const TopBar = () => {
   return (
     <section className="col-span-10 bg-green-900 text-white font-bold p-3 hidden md:block">
-      <nav className="flex flex-row justify-end items-center text-xl gap-6 px-4 sm:px-8 mt-5 bg-white">
+      <nav className="flex flex-row justify-end items-center text-xl gap-6 px-4 sm:px-8 mt-5 bg-cyan-400 shadow-amber-300 shadow-md">
         <div className="flex flex-row justify-between items-center">
           <a href="#">
             <img
