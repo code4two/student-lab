@@ -22,13 +22,25 @@ const SideBar = () => {
           // BioImage="https://cdn.britannica.com/33/4833-050-F6E415FE/Flag-United-States-of-America.jpg"
           BioImage={profilePic}
           BioTitle="Frontend Developer"
-          BioDescription="Buiding solution based scalable projects responsive on all screens"
+          BioDescription="Buiding Solution Based Scalable Projects responsive on all screens"
         />
         <div className="px-2 pt-2">
-          <Navbar title="Dashboard" Icon2={RxDashboard} SideLink="" />
-          <Navbar title="Add New Task" Icon2={PiStudentBold} SideLink="" />
-          <Navbar title="Pending Tasks" Icon2={IoMdSchool} SideLink="" />
-          <Navbar title="Completed Tasks" Icon2={CgProfile} SideLink="" />
+          <Navbar title="Dashboard" Icon2={RxDashboard} SideLink="/dashboard" />
+          <Navbar
+            title="Add New Task"
+            Icon2={PiStudentBold}
+            SideLink="/new-task"
+          />
+          <Navbar
+            title="Pending Tasks"
+            Icon2={IoMdSchool}
+            SideLink="/pending-tasks"
+          />
+          <Navbar
+            title="Completed Tasks"
+            Icon2={CgProfile}
+            SideLink="/completed-tasks"
+          />
         </div>
         <div className="px-2 bg-red-400">
           <div className="flex items-center">
